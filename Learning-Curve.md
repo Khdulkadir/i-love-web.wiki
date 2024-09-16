@@ -20,4 +20,4 @@
 
 ## Sprint 1 | Week 3
 
-* Epic -> Stories -> Userstories
+* Epic -> Stories -> Taken
