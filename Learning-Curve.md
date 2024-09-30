@@ -23,3 +23,15 @@
 * Epic -> Stories -> Taken
 
 * MoSCoW
+
+## Sprint 2 | Week 1
+
+## Sprint 2 | Week 2
+
+* Hoe kan ik gevoelige data verbergen wanneer ik het push naar een github repo?
+
+-Dmv .env
+
+* Hoe kan ik zorgen dat onnodige bestanden zoals nodemodules niet gepushed worden naar de github repo?
+
+-Dmv .gitignore
