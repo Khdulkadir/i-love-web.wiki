@@ -37,3 +37,5 @@
 * Hoe kan ik zorgen dat onnodige bestanden zoals nodemodules niet gepushed worden naar de github repo?
 
 -Dmv .gitignore
+
+* Componenten
