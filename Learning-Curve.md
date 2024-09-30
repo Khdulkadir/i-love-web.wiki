@@ -26,6 +26,8 @@
 
 ## Sprint 2 | Week 1
 
+* Data model
+
 ## Sprint 2 | Week 2
 
 * Hoe kan ik gevoelige data verbergen wanneer ik het push naar een github repo?
